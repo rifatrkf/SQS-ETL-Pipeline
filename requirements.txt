@@ -1,0 +1,8 @@
+# AWS SDK for Python (Used for SQS/LocalStack connection)
+boto3
+
+# PostgreSQL database adapter
+psycopg2-binary
+
+# Tool to read key-value pairs from a .env file
+python-dotenv

@@ -1,0 +1,26 @@
+# Git
+.git
+.gitignore
+
+# Environments & Secrets
+.env
+.env.example
+
+# Virtual Environments
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Docs & Orchestration (Not needed inside the container)
+*.md
+docker-compose.yml
+Makefile
+init.sql
+message_generator.go
+prepare.sh
+go.mod
+go.sum

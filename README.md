@@ -1,0 +1,1 @@
+Please read `DOCUMENTATION.md` for the complete project details and instructions.
